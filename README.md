@@ -14,6 +14,8 @@ Container images built and published by `thanoslabs`, mostly for software whose 
 
 | Image | Upstream | Description |
 | ----- | -------- | ----------- |
+| [`orca`](images/orca/Dockerfile) | [stablyai/orca](https://github.com/stablyai/orca) | Standalone headless server with agent and GitOps tools. |
+| [`orca-relay`](images/orca-relay/Dockerfile) | [stablyai/orca](https://github.com/stablyai/orca/tree/main/cloud) | Official relay runtime; independent authentication not yet validated. |
 | [`paseo`](images/paseo/Dockerfile) | [getpaseo/paseo](https://github.com/getpaseo/paseo) | Paseo daemon with pinned Codex, Pi, and GitOps tooling. |\n| [`paseo-relay`](images/paseo-relay/Dockerfile) | [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) | End-to-end encrypted relay for Paseo clients and daemons. Non-root, read-only-root friendly. |
 
 Find versions and digests on each image's [GitHub releases](https://github.com/thanoslabs/containers/releases) (tagged `<name>/X.Y.Z`). Pin by digest:
