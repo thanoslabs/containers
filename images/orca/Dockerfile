@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:24.22.2-bookworm-slim
+FROM node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c
 ARG ORCA_VERSION=1.4.302
 ARG TARGETARCH
 ARG MISE_VERSION=v2026.10.10
